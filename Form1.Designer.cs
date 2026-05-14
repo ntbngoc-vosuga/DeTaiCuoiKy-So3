@@ -44,14 +44,14 @@
             this.guna2AnimateWindow2 = new Guna.UI2.WinForms.Guna2AnimateWindow(this.components);
             this.guna2BorderlessForm1 = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
             this.panelmain = new System.Windows.Forms.Panel();
-            this.guna2CustomGradientPanel4 = new Guna.UI2.WinForms.Guna2CustomGradientPanel();
-            this.rtbwordfamily = new System.Windows.Forms.RichTextBox();
-            this.lbwordfamily = new System.Windows.Forms.Label();
-            this.flowlayoutmeaning = new System.Windows.Forms.FlowLayoutPanel();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.flowlayoutmeaning = new System.Windows.Forms.FlowLayoutPanel();
             this.lstsuggest = new System.Windows.Forms.ListBox();
             this.lword = new System.Windows.Forms.Label();
             this.lbphonic = new System.Windows.Forms.Label();
+            this.guna2CustomGradientPanel4 = new Guna.UI2.WinForms.Guna2CustomGradientPanel();
+            this.rtbwordfamily = new System.Windows.Forms.RichTextBox();
+            this.lbwordfamily = new System.Windows.Forms.Label();
             this.gunalbword = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.panelsearch.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
@@ -61,8 +61,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.guna2CirclePictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.picclear)).BeginInit();
             this.panelmain.SuspendLayout();
-            this.guna2CustomGradientPanel4.SuspendLayout();
             this.panel1.SuspendLayout();
+            this.guna2CustomGradientPanel4.SuspendLayout();
             this.SuspendLayout();
             // 
             // panelsearch
@@ -155,9 +155,9 @@
             this.panel2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.panel2.BackColor = System.Drawing.Color.Transparent;
-            this.panel2.Controls.Add(this.txtinput);
             this.panel2.Controls.Add(this.guna2CirclePictureBox1);
             this.panel2.Controls.Add(this.picclear);
+            this.panel2.Controls.Add(this.txtinput);
             this.panel2.Location = new System.Drawing.Point(344, 6);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(521, 65);
@@ -169,7 +169,7 @@
             this.txtinput.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtinput.Font = new System.Drawing.Font("Segoe UI Semibold", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtinput.Location = new System.Drawing.Point(48, 11);
+            this.txtinput.Location = new System.Drawing.Point(59, 12);
             this.txtinput.Name = "txtinput";
             this.txtinput.Size = new System.Drawing.Size(303, 43);
             this.txtinput.TabIndex = 0;
@@ -182,7 +182,7 @@
             this.guna2CirclePictureBox1.BackColor = System.Drawing.Color.White;
             this.guna2CirclePictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("guna2CirclePictureBox1.Image")));
             this.guna2CirclePictureBox1.ImageRotate = 0F;
-            this.guna2CirclePictureBox1.Location = new System.Drawing.Point(311, 13);
+            this.guna2CirclePictureBox1.Location = new System.Drawing.Point(318, 13);
             this.guna2CirclePictureBox1.Name = "guna2CirclePictureBox1";
             this.guna2CirclePictureBox1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             this.guna2CirclePictureBox1.Size = new System.Drawing.Size(40, 39);
@@ -195,7 +195,7 @@
             this.picclear.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.picclear.BackColor = System.Drawing.Color.White;
             this.picclear.Image = ((System.Drawing.Image)(resources.GetObject("picclear.Image")));
-            this.picclear.Location = new System.Drawing.Point(311, 17);
+            this.picclear.Location = new System.Drawing.Point(318, 18);
             this.picclear.Name = "picclear";
             this.picclear.Size = new System.Drawing.Size(40, 32);
             this.picclear.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -221,57 +221,6 @@
             this.panelmain.Size = new System.Drawing.Size(1113, 582);
             this.panelmain.TabIndex = 13;
             // 
-            // guna2CustomGradientPanel4
-            // 
-            this.guna2CustomGradientPanel4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.guna2CustomGradientPanel4.BackColor = System.Drawing.Color.White;
-            this.guna2CustomGradientPanel4.BorderRadius = 20;
-            this.guna2CustomGradientPanel4.Controls.Add(this.rtbwordfamily);
-            this.guna2CustomGradientPanel4.Controls.Add(this.lbwordfamily);
-            this.guna2CustomGradientPanel4.FillColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
-            this.guna2CustomGradientPanel4.FillColor3 = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
-            this.guna2CustomGradientPanel4.ForeColor = System.Drawing.Color.Black;
-            this.guna2CustomGradientPanel4.Location = new System.Drawing.Point(616, 160);
-            this.guna2CustomGradientPanel4.Name = "guna2CustomGradientPanel4";
-            this.guna2CustomGradientPanel4.Size = new System.Drawing.Size(425, 257);
-            this.guna2CustomGradientPanel4.TabIndex = 8;
-            this.guna2CustomGradientPanel4.Paint += new System.Windows.Forms.PaintEventHandler(this.guna2CustomGradientPanel4_Paint);
-            // 
-            // rtbwordfamily
-            // 
-            this.rtbwordfamily.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.rtbwordfamily.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rtbwordfamily.Location = new System.Drawing.Point(24, 62);
-            this.rtbwordfamily.Name = "rtbwordfamily";
-            this.rtbwordfamily.Size = new System.Drawing.Size(378, 167);
-            this.rtbwordfamily.TabIndex = 4;
-            this.rtbwordfamily.Text = "";
-            // 
-            // lbwordfamily
-            // 
-            this.lbwordfamily.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.lbwordfamily.AutoSize = true;
-            this.lbwordfamily.BackColor = System.Drawing.Color.Transparent;
-            this.lbwordfamily.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbwordfamily.ForeColor = System.Drawing.Color.White;
-            this.lbwordfamily.Location = new System.Drawing.Point(15, 9);
-            this.lbwordfamily.Name = "lbwordfamily";
-            this.lbwordfamily.Size = new System.Drawing.Size(243, 50);
-            this.lbwordfamily.TabIndex = 0;
-            this.lbwordfamily.Text = "Word Family";
-            // 
-            // flowlayoutmeaning
-            // 
-            this.flowlayoutmeaning.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.flowlayoutmeaning.BackColor = System.Drawing.Color.Transparent;
-            this.flowlayoutmeaning.Location = new System.Drawing.Point(32, 160);
-            this.flowlayoutmeaning.Name = "flowlayoutmeaning";
-            this.flowlayoutmeaning.Size = new System.Drawing.Size(561, 363);
-            this.flowlayoutmeaning.TabIndex = 3;
-            this.flowlayoutmeaning.TabStop = true;
-            // 
             // panel1
             // 
             this.panel1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
@@ -288,6 +237,18 @@
             this.panel1.Size = new System.Drawing.Size(1051, 554);
             this.panel1.TabIndex = 11;
             this.panel1.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
+            // 
+            // flowlayoutmeaning
+            // 
+            this.flowlayoutmeaning.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.flowlayoutmeaning.BackColor = System.Drawing.Color.Transparent;
+            this.flowlayoutmeaning.Location = new System.Drawing.Point(32, 160);
+            this.flowlayoutmeaning.Name = "flowlayoutmeaning";
+            this.flowlayoutmeaning.Size = new System.Drawing.Size(561, 363);
+            this.flowlayoutmeaning.TabIndex = 3;
+            this.flowlayoutmeaning.TabStop = true;
             // 
             // lstsuggest
             // 
@@ -331,6 +292,45 @@
             this.lbphonic.Text = "phonic";
             this.lbphonic.Click += new System.EventHandler(this.lbphonic_Click);
             // 
+            // guna2CustomGradientPanel4
+            // 
+            this.guna2CustomGradientPanel4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.guna2CustomGradientPanel4.BackColor = System.Drawing.Color.Transparent;
+            this.guna2CustomGradientPanel4.BorderRadius = 20;
+            this.guna2CustomGradientPanel4.Controls.Add(this.rtbwordfamily);
+            this.guna2CustomGradientPanel4.Controls.Add(this.lbwordfamily);
+            this.guna2CustomGradientPanel4.FillColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
+            this.guna2CustomGradientPanel4.FillColor3 = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
+            this.guna2CustomGradientPanel4.ForeColor = System.Drawing.Color.Black;
+            this.guna2CustomGradientPanel4.Location = new System.Drawing.Point(616, 160);
+            this.guna2CustomGradientPanel4.Name = "guna2CustomGradientPanel4";
+            this.guna2CustomGradientPanel4.Size = new System.Drawing.Size(425, 257);
+            this.guna2CustomGradientPanel4.TabIndex = 8;
+            this.guna2CustomGradientPanel4.Paint += new System.Windows.Forms.PaintEventHandler(this.guna2CustomGradientPanel4_Paint);
+            // 
+            // rtbwordfamily
+            // 
+            this.rtbwordfamily.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.rtbwordfamily.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rtbwordfamily.Location = new System.Drawing.Point(24, 62);
+            this.rtbwordfamily.Name = "rtbwordfamily";
+            this.rtbwordfamily.Size = new System.Drawing.Size(378, 167);
+            this.rtbwordfamily.TabIndex = 4;
+            this.rtbwordfamily.Text = "";
+            // 
+            // lbwordfamily
+            // 
+            this.lbwordfamily.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.lbwordfamily.AutoSize = true;
+            this.lbwordfamily.BackColor = System.Drawing.Color.Transparent;
+            this.lbwordfamily.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbwordfamily.ForeColor = System.Drawing.Color.White;
+            this.lbwordfamily.Location = new System.Drawing.Point(15, 9);
+            this.lbwordfamily.Name = "lbwordfamily";
+            this.lbwordfamily.Size = new System.Drawing.Size(243, 50);
+            this.lbwordfamily.TabIndex = 0;
+            this.lbwordfamily.Text = "Word Family";
+            // 
             // gunalbword
             // 
             this.gunalbword.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
@@ -371,10 +371,10 @@
             ((System.ComponentModel.ISupportInitialize)(this.guna2CirclePictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.picclear)).EndInit();
             this.panelmain.ResumeLayout(false);
-            this.guna2CustomGradientPanel4.ResumeLayout(false);
-            this.guna2CustomGradientPanel4.PerformLayout();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
+            this.guna2CustomGradientPanel4.ResumeLayout(false);
+            this.guna2CustomGradientPanel4.PerformLayout();
             this.ResumeLayout(false);
 
         }

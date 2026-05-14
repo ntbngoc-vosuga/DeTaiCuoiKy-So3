@@ -407,36 +407,7 @@ namespace TuDienTiangAnhViet
         }
         private void txtinput_KeyUp(object sender, KeyEventArgs e)
         {
-            if (e.KeyCode == Keys.Enter)
-                return;
 
-            string keyword = txtinput.Text.Trim();
-
-            if (string.IsNullOrWhiteSpace(keyword))
-            {
-                lstsuggest.Visible = false;
-                return;
-            }
-
-            var suggest = dictionary.Keys
-                .Where(x => x.StartsWith(
-                    keyword,
-                    StringComparison.OrdinalIgnoreCase))
-                .Take(8)
-                .ToList();
-
-            lstsuggest.BeginUpdate();
-
-            lstsuggest.Items.Clear();
-
-            foreach (var item in suggest)
-            {
-                lstsuggest.Items.Add(item);
-            }
-
-            lstsuggest.EndUpdate();
-
-            lstsuggest.Visible = suggest.Count > 0;
         }
 
         private void pictureBox1_Click_1(object sender, EventArgs e)
